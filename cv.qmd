@@ -1,6 +1,6 @@
 ---
-title: "Curriculum Vitae"
-author: "Corey Adams, Ph.D."
+title: "Corey Adams, Ph.D."
+subtitle: "Senior Software Engineer | Computational Scientist | Physicist"
 format:
   html:
     toc: true
@@ -13,92 +13,120 @@ format:
 format-links: [typst]
 ---
 
-## Interests
-Deep Learning and AI for Science; High Performance Computing and Supercomputing; AI for Fundamental Physics.
+[LinkedIn](https://www.linkedin.com/in/corey-adams-6b28aa152/) • [GitHub](https://github.com/coreyjadams) • [Google Scholar](https://scholar.google.com/citations?user=tQ0EzpUAAAAJ&hl=en)
 
-## Background
-Accomplished computational scientist with a strong foundation in fundamental science and a track record of applying cutting-edge AI methodologies to diverse projects. Proficient in integrating AI solutions into complex computing environments, pushing the boundaries of high-performance computing and contributing significantly to the intersection of AI, machine learning, and computational science.
+**Interests:** Deep Learning, High Performance Computing, AI for Physics
+
+**Background:** Accomplished computational scientist with a strong foundation in fundamental science and a track record of applying cutting-edge AI methodologies to diverse projects. A decade of experience with performance optimization for AI and HPC, from single device to supercomputer scale. Proficient in integrating AI solutions into complex computing environments, pushing the boundaries of high-performance computing and contributing to the intersection of AI, machine learning, and computational science.
 
 ## Skills
 
-**Deep Learning**: Computer Vision (CNN, GNN, Classification, Detection, Segmentation, UNet, YOLO), Sparse Neural Networks, Generative, Unsupervised and Self-Supervised Learning (GANs, AEs, SimCLR), Surrogate Models, Distributed Learning and Inference, Scaling, Graph Neural Networks, Machine Learning, Pattern Recognition.
+**Deep Learning:** Computer Vision (CNN, GNN, Classification, Detection, Segmentation, UNet, YOLO), Sparse Neural Networks, Generative, Unsupervised and Self-Supervised Learning (GANs, AEs, SimCLR), Surrogate Models, Neural Operators, Distributed Learning and Inference, Scaling, Graph Neural Networks, Machine Learning, Pattern Recognition.
 
-**Computing**: Python, C++, C, Tensorflow, PyTorch, Keras, JAX, libTorch, MPI, HDF5, Profiling (vtune/nvprof/cprofile), unix, slurm/pbs, containers.
+**Languages and Frameworks:** PyTorch (including FSDP, DTensor), Python, C++, C, CUDA-Python, TensorFlow, Keras, JAX.
 
-**Foundational**: Mathematics (differential equations, linear algebra, advanced calculus), data analysis, probability and statistics, fundamental physics, mathematical modeling, research skills.
+**Distributed & HPC:** MPI, NCCL/RCCL/oneCCL, Slurm/PBS, HDF5/Zarr, Docker/Enroot.
 
-**Communication**: technical and popular writing, creator of lectures and workshops on AI and
-scientific computing. Management and mentorship of staff, teamwork, collaboration.
+**Profiling and Performance:** Nsight Systems, VTune, PyTorch Profiler, cProfile/line_profiler (python), mixed precision, CUDA graphs, Triton, NVIDIA Warp, torch.compile.
+
+**Foundational:** Mathematics (differential equations, linear algebra, advanced calculus), data analysis, probability and statistics, fundamental physics, mathematical modeling, research skills.
+
+**Communication:** Technical and popular writing; creator of lectures and workshops on AI and scientific computing; management and mentorship of staff; teamwork and collaboration.
 
 ## Experience
 
-**NVIDIA** [TODO: start year - Present]{.cvdate} \
-TODO: title
+**NVIDIA Corporation** [Dec 2024 – Present]{.cvdate} \
+Senior Software Engineer, PhysicsNeMo
 
-- ShardTensor: domain parallelism for high-resolution scientific AI (AI4S Workshop @ SC26).
+- **Domain Parallelism:** Invented and architected ShardTensor, a novel domain-parallelism framework that scales high-resolution scientific data beyond single-GPU memory limits during training and inference. Now a core capability of PhysicsNeMo. [Documentation](https://docs.nvidia.com/physicsnemo/latest/user-guide/domain_parallelism_entry_point.html), [Examples](https://github.com/NVIDIA/physicsnemo/tree/main/examples/minimal/ShardTensorExamples), [Publication](https://arxiv.org/abs/2605.11111).
+- **Performance:** Served as performance lead for PhysicsNeMo, delivering up to 30x speedups on top CAE models ([Blog post](https://nvidia.github.io/physicsnemo/blog/2025/10/21/physicsnemo-domino-opt/)). Architected SciML datapipes for high-concurrency IO with GPU stream parallelism.
+- **GeoTransolver:** Authored GeoTransolver (jointly with R. Ranade), PhysicsNeMo's top-performing surrogate model for CFD and CAE applications. [Training Recipe](https://github.com/NVIDIA/physicsnemo/tree/main/examples/cfd/external_aerodynamics/transformer_models), [Publication](https://arxiv.org/abs/2512.20399).
+- **v2.0 Leadership:** Led the entire engineering team in the v2.0 refactor of PhysicsNeMo, delivering on time and leading to a sustained increase in downloads. Monthly downloads increased by 3x since the v2.0 release.
+- Top contributor to PhysicsNeMo (3k+ GitHub stars, 100+ contributors) over the past [12 months](https://github.com/NVIDIA/physicsnemo/graphs/contributors?from=7%2F5%2F2025), owning domain parallelism, datapipes, multiple models, CI/CD, testing infrastructure, and multiple end-to-end training recipes.
 
-**Advanced Micro Devices (AMD)** [2024 - TODO]{.cvdate} \
+**Advanced Micro Devices (AMD)** [July 2024 – Dec 2024]{.cvdate} \
 Senior Member of Technical Staff
 
-- Lead for AI on the ROCm stack and Instinct GPU Product line for Technical Marketing
-Engineering.
-- Develop content, demos, technical and educational material related to AI GPU programming
-on MI300X GPUs.
+- Lead for AI on the ROCm stack and Instinct GPU product line for Technical Marketing Engineering.
+- Developed content, demos, and technical and educational material related to AI GPU programming on MI300X GPUs.
 
-**Argonne National Laboratory** [2018 - 2024]{.cvdate} \
-Computational Scientist, Physicist
+**Argonne National Laboratory** [Sept 2018 – July 2024]{.cvdate} \
+Computational Scientist, Physicist (Oct 2022 – July 2024); Asst. Computer Scientist, Asst. Physicist (Sept 2018 – Oct 2022)
 
-- Lead of AI software on Aurora supercomputer, #2 in the world with more than 60k GPUs.
-- Developer of multiple novel AI techniques for science, such as
-    - Creating graph neural networks that obey fundamental physical laws of physics in JAX to solve quantum many body physics.
-    - Creating a unique, fully differentiable simulation software in Jax where trainable parameters are based on interpretable physical quantities of experimental devices, and training with both supervised and unsupervised methods.
-- Interface with hardware vendors for benchmarking AI-for-science applications, including Intel, Nvidia, Sambanova, Cerebras.
+- Lead of AI software on the Aurora supercomputer, #2 in the world with more than 60k GPUs.
+- Developed multiple novel AI techniques for science, including graph neural networks that obey fundamental physical laws in JAX to solve quantum many-body physics.
+- Created a unique, fully differentiable simulation software in JAX where trainable parameters are based on interpretable physical quantities of experimental devices, trained with both supervised and unsupervised methods.
+- Interfaced with hardware vendors for benchmarking AI-for-science applications, including NVIDIA, SambaNova, and Cerebras.
 
-**Harvard University** [2017 - 2018]{.cvdate} \
-Postdoctoral Fellow, with Prof. Roxanne Guenette
+**Harvard University** [Feb 2017 – Sept 2018]{.cvdate} \
+Postdoctoral Research Associate
 
-- Search for an electron-like low-energy excess in MicroBooNE; deep learning for time projection chambers.
-- Leader in the DeepLearnPhysics group, building shared deep learning tools for neutrino experiments.
-
-**Yale University** [2012 - 2017]{.cvdate} \
-Graduate Research Assistant, with Profs. Bonnie Fleming and Ornella Palamara
-
-- Dissertation research on electron neutrinos in ArgoNeuT and MicroBooNE; development and proposal of the SBN Program.
+- Physicist working on the MicroBooNE, SBND, and NEXT neutrino experiments.
+- Pioneered applications of deep learning to neutrino physics.
 
 ## Education
 
-**Doctor of Philosophy -- Physics** \
-*Yale University* [May 2017]{.cvdate} \
-Dissertation: *First Detection of Low Energy Electron Neutrinos in Liquid Argon Time Projection Chambers*
+- Ph.D., Physics — Yale University [May 2017]{.cvdate}
+- M.Phil., Physics — Yale University [May 2014]{.cvdate}
+- M.Sci., Physics — Yale University [May 2014]{.cvdate}
+- B.S., Mathematics — University of Rochester [May 2011]{.cvdate}
+- B.S., Physics — University of Rochester [May 2011]{.cvdate}
 
-**Master of Science -- Physics** \
-*Yale University* [May 2014]{.cvdate}
+## Sample Projects
 
-**Bachelor of Science -- Physics** \
-*University of Rochester* [May 2011]{.cvdate}
-
-**Bachelor of Science -- Mathematics** \
-*University of Rochester* [May 2011]{.cvdate}
-
+- **[PhysicsNeMo](https://github.com/NVIDIA/physicsnemo/tree/main)** — Open-source AI physics software from NVIDIA. 3000+ stars on GitHub. Top contributor since joining the team in Dec. 2024, of 100+ contributors. Lead architect of [domain parallelism](https://github.com/NVIDIA/physicsnemo/tree/main/physicsnemo/domain_parallel), the [datapipes](https://github.com/NVIDIA/physicsnemo/tree/main/physicsnemo/datapipes), and multiple [training recipes](https://github.com/NVIDIA/physicsnemo/tree/main/examples/cfd/external_aerodynamics/unified_external_aero_recipe), as well as the core architect for the repository.
+- **[CosmicTagger](https://github.com/coreyjadams/CosmicTagger)** — Deep-learning image segmentation (UResNet) for fundamental physics detectors. Beats state-of-the-art by 5x accuracy; deployed as a comparative benchmark and acceptance test on multiple supercomputers. PyTorch, JAX, and TF implementations. Scaled to thousands of ranks on multiple HPC systems. (Lead Developer, Inactive)
+- **[Larcv3](https://github.com/DeepLearnPhysics/larcv3)** — C/C++ data serialization package for sparse and irregular data, built on HDF5 with a Python interface. Scaled to 20k+ ranks with MPI. (Lead Developer, Inactive)
+- **[SparseEventID](https://github.com/coreyjadams/NEXT_SparseEventID)** — Sparse, 3D computer vision models for fundamental physics detectors. Classification as well as object detection and SimCLR unsupervised representation learning. PyTorch. (Lead Developer, Inactive)
+- **[QMC](https://github.com/Nuclear-Physics-with-Machine-Learning/JAX_QMC_2)** — Differentiable solver of the multibody Schrödinger equation (quantum mechanics) in JAX. Scales with mpi4jax to thousands of ranks. (Lead Developer, Inactive) (Private code, available on request)
 
 ## Awards
 
-**Department of Energy - Early Career Award** [2021]{.cvdate} \
-Office of Science, Nuclear Physics
-
-**Impact Argonne Awards (4)** [2018-2022]{.cvdate} \
-Argonne National Laboratory
-
-## Awards and Fellowships
-
-- Neutrino Physics Center Scholar, Fermilab [2016]{.cvdate}
-- Universities Research Association Visiting Scholar Fellowship, Fermilab [2015]{.cvdate}
-- Excellence in Undergraduate Teaching Award, University of Rochester [2011]{.cvdate}
-- Bausch and Lomb Scholarship for Excellence in Science, University of Rochester [2007]{.cvdate}
+- Department of Energy Early Career Award ($2.5M) — Office of Science, Nuclear Physics [2021]{.cvdate}
+- Impact Argonne Awards (4) — Argonne National Laboratory [2018–2022]{.cvdate}
+- Neutrino Physics Center Scholar — Fermi National Accelerator Laboratory [2016]{.cvdate}
+- University Research Association Visiting Scholar — Fermi National Accelerator Laboratory [2015]{.cvdate}
+- Excellence in Undergraduate Teaching Award — University of Rochester [2011]{.cvdate}
 
 ## Selected Publications
 
-- "First Detection of Low Energy Electron Neutrinos in a Liquid Argon Time Projection Chamber", ArgoNeuT Collaboration, Phys. Rev. D 95, 072005 (2017)
-- "Convolutional Neural Networks Applied to Neutrino Events in a Liquid Argon Time Projection Chamber", MicroBooNE Collaboration, JINST 12, P03011 (2017)
-- "Design and Construction of the MicroBooNE Detector", MicroBooNE Collaboration, JINST 12, P02017 (2017)
-- "Noise Characterization and Filtering in the MicroBooNE Liquid Argon TPC", MicroBooNE Collaboration, JINST 12, P08003 (2017)
+[Google Scholar](https://scholar.google.com/citations?user=tQ0EzpUAAAAJ&hl=en) (70+ more, h-index 40)
+
+- "GeoTransolver: Learning Physics on Irregular Domains Using Multi-scale Geometry Aware Physics Attention Transformer," C. Adams, R. Ranade, R. Cherukuri, S. Choudhry, Submitted to NeurIPS 2026.
+- "ShardTensor: Domain Parallelism for Scientific Machine Learning," C. Adams, P. Harrington, A. Subramaniam, M. S. Abbas, J. Pathak, M. Pritchard, S. Choudhry, Submitted to SuperComputing 2026.
+- "Demonstration of Portable Performance of Scientific Machine Learning on High Performance Computing Systems," K. Hossain, R. Balin, C. Adams, et al., Proceedings of the SC'23 Workshops (2023).
+- "Nuclei with up to A = 6 nucleons with artificial neural network wave functions," A. Gnech, C. Adams, N. Brawand, G. Carleo, A. Lovato, N. Rocco, Few-Body Systems, 63, 1 (2022).
+- "Variational Monte Carlo calculations of A ≤ 4 nuclei with an artificial neural-network correlator ansatz," C. Adams, G. Carleo, A. Lovato, N. Rocco, Phys. Rev. Lett. 127, 022502 (2021).
+- "Demonstration of background rejection using deep convolutional neural networks in the NEXT experiment," NEXT Collaboration, Journal of High Energy Physics, vol. 2021, art. 189 (2021).
+- "Cosmic Background Removal with Deep Neural Networks in SBND," SBND Collaboration, Front. Artif. Intell. (24 August 2021).
+- "Convolutional Neural Networks Applied to Neutrino Events in a Liquid Argon Time Projection Chamber," MicroBooNE Collaboration, JINST 12, P03011 (2017).
+
+## Selected Workshops, Lectures and Seminars
+
+- AI Frameworks on the Aurora Supercomputer — ALCF Developer Session, Virtual, 2024
+- AI for Fundamental Physics — DOE National Science Bowl, Science Day, Leesburg, VA, 2024
+- The Aurora Supercomputer — Argonne Colloquium, Lemont, IL, 2024
+- Neutrinoless Double Beta Decay at Argonne — Argonne Seminar, Lemont, IL, 2024
+- CNNs and GNNs for Physics — COFI Winter School, San Juan, PR, 2023
+- AI in the NEXT Experiment — AI in Nuclear Physics, DNP 2023
+- Calculation of Nuclear Ground States using Artificial Neural Networks — ALCF Hands-on Workshop, Lemont, IL, 2023
+- AI and Neutrino Physics — U. Chicago Physics Seminar, Hyde Park, IL, 2023
+- Sparse IO for Deep Learning — PyHEP Workshop, Virtual, 2022
+- Machine Learning Quantum Mechanics — Argonne Training Program for Extreme Scale Computing, St. Charles, IL, 2022
+- AI/ML on High Performance Computing — Beam Dynamics Workshop, Chicago, IL, 2022
+- AI in Neutrinoless Double Beta Decay — Physics Seminar, Rice University, 2022
+- AI and Neutrinoless Double Beta Decay — MODE Conference, Virtual, 2021
+- Artificial Intelligence – Computing Requirements — National Nuclear Security Administration, Emerging Technologies, Virtual, 2021
+- Machine Learning for Neutrinoless Double Beta Decay in NEXT — Dark-matter and Neutrino Computation Explored (DANCE) ML, Virtual, 2020
+- Machine Learning Day, "Autoencoders" — Argonne Training Program for Extreme Scale Computing, Virtual, 2020
+- Python on HPC — Simulation, Data, and Learning Workshop, Virtual, 2020
+- ALCF Data and Learning Frameworks — Computational Performance Workshop, Lemont, IL, 2019
+- Sparse Convolutional Networks — Greater Chicago Area Systems Research Workshop, Chicago, IL, 2019
+- Machine Learning, Data Science and Neutrino Physics at Argonne's Leadership Computing Facility — SLAC AI Seminar, Menlo Park, CA, 2019
+- Deep Learning and Neutrino Physics — Argonne Leadership Computing Facility Seminar, Lemont, IL, 2018
+
+## Professional Service
+
+**Committee Service:** Argonne Named Fellow Committee (2019, member; 2020–2023, co-chair); ASRC Integrated Research Infrastructure Task Force (2020–2021); ALCF Postdoc Committee (chair, 2020–2024); Argonne Postdoc Award Committee (member, 2020); Physics DEIA Committee (member, 2019–2024).
+
+**Workshops Led or Co-Organized:** ALCF AI Training Series (2022, 2023); Computational Performance Workshop (2021); Neutrino Physics and Machine Learning (2020); Simulation, Data, Learning Workshop (2019).
