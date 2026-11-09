@@ -1,0 +1,26 @@
+project:
+  type: website
+  # Published talks are pre-rendered decks copied in by hand; serve them as-is.
+  resources:
+    - CNAME
+    - "talks/**"
+
+website:
+  title: "Corey Adams"
+  site-url: https://coreyadams.net
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - cv.qmd
+      - talks.qmd
+    right:
+      - icon: github
+        href: https://github.com/coreyjadams
+      - icon: linkedin
+        href: https://www.linkedin.com/in/corey-adams-6b28aa152/
+
+format:
+  html:
+    theme: litera
+    css: styles.css

@@ -1,0 +1,104 @@
+---
+title: "Curriculum Vitae"
+author: "Corey Adams, Ph.D."
+format:
+  html:
+    toc: true
+  typst:
+    output-file: cv.pdf
+    papersize: us-letter
+    margin:
+      x: 0.8in
+      y: 0.8in
+format-links: [typst]
+---
+
+## Interests
+Deep Learning and AI for Science; High Performance Computing and Supercomputing; AI for Fundamental Physics.
+
+## Background
+Accomplished computational scientist with a strong foundation in fundamental science and a track record of applying cutting-edge AI methodologies to diverse projects. Proficient in integrating AI solutions into complex computing environments, pushing the boundaries of high-performance computing and contributing significantly to the intersection of AI, machine learning, and computational science.
+
+## Skills
+
+**Deep Learning**: Computer Vision (CNN, GNN, Classification, Detection, Segmentation, UNet, YOLO), Sparse Neural Networks, Generative, Unsupervised and Self-Supervised Learning (GANs, AEs, SimCLR), Surrogate Models, Distributed Learning and Inference, Scaling, Graph Neural Networks, Machine Learning, Pattern Recognition.
+
+**Computing**: Python, C++, C, Tensorflow, PyTorch, Keras, JAX, libTorch, MPI, HDF5, Profiling (vtune/nvprof/cprofile), unix, slurm/pbs, containers.
+
+**Foundational**: Mathematics (differential equations, linear algebra, advanced calculus), data analysis, probability and statistics, fundamental physics, mathematical modeling, research skills.
+
+**Communication**: technical and popular writing, creator of lectures and workshops on AI and
+scientific computing. Management and mentorship of staff, teamwork, collaboration.
+
+## Experience
+
+**NVIDIA** [TODO: start year - Present]{.cvdate} \
+TODO: title
+
+- ShardTensor: domain parallelism for high-resolution scientific AI (AI4S Workshop @ SC26).
+
+**Advanced Micro Devices (AMD)** [2024 - TODO]{.cvdate} \
+Senior Member of Technical Staff
+
+- Lead for AI on the ROCm stack and Instinct GPU Product line for Technical Marketing
+Engineering.
+- Develop content, demos, technical and educational material related to AI GPU programming
+on MI300X GPUs.
+
+**Argonne National Laboratory** [2018 - 2024]{.cvdate} \
+Computational Scientist, Physicist
+
+- Lead of AI software on Aurora supercomputer, #2 in the world with more than 60k GPUs.
+- Developer of multiple novel AI techniques for science, such as
+    - Creating graph neural networks that obey fundamental physical laws of physics in JAX to solve quantum many body physics.
+    - Creating a unique, fully differentiable simulation software in Jax where trainable parameters are based on interpretable physical quantities of experimental devices, and training with both supervised and unsupervised methods.
+- Interface with hardware vendors for benchmarking AI-for-science applications, including Intel, Nvidia, Sambanova, Cerebras.
+
+**Harvard University** [2017 - 2018]{.cvdate} \
+Postdoctoral Fellow, with Prof. Roxanne Guenette
+
+- Search for an electron-like low-energy excess in MicroBooNE; deep learning for time projection chambers.
+- Leader in the DeepLearnPhysics group, building shared deep learning tools for neutrino experiments.
+
+**Yale University** [2012 - 2017]{.cvdate} \
+Graduate Research Assistant, with Profs. Bonnie Fleming and Ornella Palamara
+
+- Dissertation research on electron neutrinos in ArgoNeuT and MicroBooNE; development and proposal of the SBN Program.
+
+## Education
+
+**Doctor of Philosophy -- Physics** \
+*Yale University* [May 2017]{.cvdate} \
+Dissertation: *First Detection of Low Energy Electron Neutrinos in Liquid Argon Time Projection Chambers*
+
+**Master of Science -- Physics** \
+*Yale University* [May 2014]{.cvdate}
+
+**Bachelor of Science -- Physics** \
+*University of Rochester* [May 2011]{.cvdate}
+
+**Bachelor of Science -- Mathematics** \
+*University of Rochester* [May 2011]{.cvdate}
+
+
+## Awards
+
+**Department of Energy - Early Career Award** [2021]{.cvdate} \
+Office of Science, Nuclear Physics
+
+**Impact Argonne Awards (4)** [2018-2022]{.cvdate} \
+Argonne National Laboratory
+
+## Awards and Fellowships
+
+- Neutrino Physics Center Scholar, Fermilab [2016]{.cvdate}
+- Universities Research Association Visiting Scholar Fellowship, Fermilab [2015]{.cvdate}
+- Excellence in Undergraduate Teaching Award, University of Rochester [2011]{.cvdate}
+- Bausch and Lomb Scholarship for Excellence in Science, University of Rochester [2007]{.cvdate}
+
+## Selected Publications
+
+- "First Detection of Low Energy Electron Neutrinos in a Liquid Argon Time Projection Chamber", ArgoNeuT Collaboration, Phys. Rev. D 95, 072005 (2017)
+- "Convolutional Neural Networks Applied to Neutrino Events in a Liquid Argon Time Projection Chamber", MicroBooNE Collaboration, JINST 12, P03011 (2017)
+- "Design and Construction of the MicroBooNE Detector", MicroBooNE Collaboration, JINST 12, P02017 (2017)
+- "Noise Characterization and Filtering in the MicroBooNE Liquid Argon TPC", MicroBooNE Collaboration, JINST 12, P08003 (2017)

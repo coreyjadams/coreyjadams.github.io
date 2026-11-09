@@ -1,0 +1,17 @@
+---
+title: "Corey Adams"
+about:
+  template: jolla
+  image: images/avatar.jpg
+  links:
+    - icon: github
+      href: https://github.com/coreyjadams
+    - icon: linkedin
+      href: https://www.linkedin.com/in/corey-adams-6b28aa152/
+---
+
+Physicist and computational scientist working on AI for science and
+high-performance computing at NVIDIA.
+
+- [CV](cv.qmd) (also as a [PDF](cv.pdf))
+- [Talks](talks.qmd)
