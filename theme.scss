@@ -1,61 +1,132 @@
 /*-- scss:defaults --*/
-$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-$primary: #1f4e79;
-$body-color: #222;
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+$ink: #0b1626;
+$primary: #2563eb;
+$accent: #76b900;
+$body-color: #1f2937;
 $link-color: $primary;
-$navbar-bg: #ffffff;
-$navbar-fg: #333;
-$navbar-hl: $primary;
-$footer-bg: #ffffff;
+$navbar-bg: $ink;
+$navbar-fg: rgba(255, 255, 255, 0.75);
+$navbar-hl: #ffffff;
+$footer-bg: $ink;
+$footer-fg: rgba(255, 255, 255, 0.6);
 $font-size-root: 17px;
-$line-height-base: 1.6;
-$headings-font-weight: 600;
+$line-height-base: 1.65;
+$headings-font-weight: 700;
+$headings-color: $ink;
+$enable-rounded: true;
+$border-radius: 0.6rem;
+$btn-border-radius: 999px;
+$btn-border-radius-sm: 999px;
 
 /*-- scss:rules --*/
 a { text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-.navbar { border-bottom: 1px solid #e5e5e5; }
-.navbar-title { font-weight: 600; letter-spacing: 0.01em; }
+// Navbar
+.navbar { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+.navbar-title { font-weight: 800; letter-spacing: -0.01em; color: #fff !important; }
+.navbar .nav-link { font-weight: 500; }
+
+// Dark title banner that continues the navbar on inner pages
+.quarto-title-banner {
+  background: linear-gradient(135deg, $ink 0%, #13294b 100%);
+  color: #fff;
+  padding: 3rem 0 2.5rem;
+  margin-bottom: 2rem;
+}
+.quarto-title-banner .title { color: #fff; font-weight: 800; letter-spacing: -0.02em; font-size: 2.6rem; }
+.quarto-title-banner .subtitle { color: rgba(255, 255, 255, 0.75); }
 
 h2 {
-  font-size: 1.15rem;
+  font-size: 0.85rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.14em;
   color: $primary;
-  border-bottom: 2px solid $primary !important;
-  padding-bottom: 0.3rem;
-  margin-top: 2.5rem;
+  border-bottom: none !important;
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
 }
 
-.subtitle.lead { color: #666; font-size: 1.15rem; }
+// Footer
+.nav-footer { border-top: none; }
+.nav-footer a { color: rgba(255, 255, 255, 0.8); }
 
 // Right-aligned dates on CV entries
 .cvdate {
   float: right;
-  font-weight: normal;
-  color: #666;
-  font-size: 0.9em;
+  font-weight: 500;
+  color: #6b7280;
+  font-size: 0.85em;
   font-variant-numeric: tabular-nums;
   margin-left: 1rem;
 }
 
-// Home page
-.hero { padding: 3rem 0 1rem; }
-.hero h1 { font-size: 2.6rem; font-weight: 700; margin-bottom: 0.25rem; }
-.hero .tagline { font-size: 1.2rem; color: #555; margin-bottom: 1.5rem; }
-.hero .btn { margin: 0 0.4rem 0.5rem 0; }
-
-// Cards on Talks and Projects pages
-.entry {
-  border: 1px solid #e5e5e5;
-  border-left: 4px solid $primary;
-  border-radius: 4px;
-  padding: 1rem 1.25rem;
-  margin-bottom: 1rem;
+// Home page hero: full-width dark band under the navbar
+.hero {
+  background:
+    radial-gradient(1200px 400px at 85% -10%, rgba(37, 99, 235, 0.35), transparent 60%),
+    radial-gradient(800px 300px at 0% 110%, rgba(118, 185, 0, 0.18), transparent 60%),
+    linear-gradient(135deg, $ink 0%, #13294b 100%);
+  color: #fff;
+  padding: 5rem 1.5rem 5rem !important;
+  margin-bottom: 3rem;
 }
-.entry h3 { font-size: 1.1rem; margin: 0 0 0.25rem; }
-.entry .venue { display: block;  color: #666; margin-bottom: 0.5rem; }
-.entry h3, .entry h3 a { color: inherit; font-weight: 600; }
+.hero-inner { max-width: 960px; margin: 0 auto; }
+.hero .eyebrow {
+  display: block;
+  color: $accent;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+.hero h1 {
+  color: #fff;
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 1rem;
+  border: none;
+}
+.hero .tagline {
+  display: block;
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 40rem;
+  margin-bottom: 2rem;
+}
+.hero .btn { margin: 0 0.5rem 0.6rem 0; padding: 0.55rem 1.3rem; font-weight: 600; }
+.hero .btn-light { color: $ink; }
+.hero .btn-outline-light:hover { color: $ink; }
+
+.home-section h2:first-child { margin-top: 0; }
+.home-section { max-width: calc(960px + 3rem); margin: 0 auto 3rem; padding: 0 1.5rem; }
+
+// Cards (home, projects, talks)
+.entry {
+  height: 100%;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.8rem;
+  padding: 1.4rem 1.5rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+.entry:hover { box-shadow: 0 10px 30px rgba(15, 23, 42, 0.10); transform: translateY(-2px); }
+.entry h3 { font-size: 1.15rem; margin: 0 0 0.3rem; }
+.entry h3, .entry h3 a { color: $ink; font-weight: 700; }
+.entry .venue {
+  display: block;
+  color: #6b7280;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
 .entry p:last-child { margin-bottom: 0; }
-.entry .btn { margin: 0.25rem 0.3rem 0 0; }
+.entry .btn { margin: 0.3rem 0.35rem 0 0; font-weight: 500; }
+.grid { margin-bottom: 1rem; }

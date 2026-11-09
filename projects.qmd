@@ -4,7 +4,9 @@ title: "Projects"
 
 ## Current
 
-::: {.entry}
+:::: {.grid}
+
+::: {.entry .g-col-12 .g-col-md-6}
 ### [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo)
 [NVIDIA · 2024 – present]{.venue}
 
@@ -14,7 +16,7 @@ architect of the repository, including domain parallelism, the datapipes,
 and several end-to-end training recipes.
 :::
 
-::: {.entry}
+::: {.entry .g-col-12 .g-col-md-6}
 ### [ShardTensor](https://docs.nvidia.com/physicsnemo/latest/user-guide/domain_parallelism_entry_point.html)
 [NVIDIA · Creator]{.venue}
 
@@ -28,7 +30,7 @@ beyond one GPU's memory.
 [Talk](talks/sc26-shardtensor/index.html){.btn .btn-sm .btn-outline-primary}
 :::
 
-::: {.entry}
+::: {.entry .g-col-12 .g-col-md-6}
 ### GeoTransolver
 [NVIDIA · Co-author, with R. Ranade]{.venue}
 
@@ -39,9 +41,13 @@ multi-scale, geometry-aware physics attention on irregular domains.
 [Paper](https://arxiv.org/abs/2512.20399){.btn .btn-sm .btn-outline-primary}
 :::
 
+::::
+
 ## Past
 
-::: {.entry}
+:::: {.grid}
+
+::: {.entry .g-col-12 .g-col-md-6}
 ### [CosmicTagger](https://github.com/coreyjadams/CosmicTagger)
 [Argonne · Lead developer]{.venue}
 
@@ -52,7 +58,7 @@ acceptance test on several supercomputers. PyTorch, JAX and TensorFlow
 versions, scaled to thousands of ranks.
 :::
 
-::: {.entry}
+::: {.entry .g-col-12 .g-col-md-6}
 ### [QMC](https://github.com/Nuclear-Physics-with-Machine-Learning/JAX_QMC_2)
 [Argonne · Lead developer]{.venue}
 
@@ -61,7 +67,7 @@ neural-network wave functions for light nuclei. Scales with mpi4jax to
 thousands of ranks. (Private code, available on request.)
 :::
 
-::: {.entry}
+::: {.entry .g-col-12 .g-col-md-6}
 ### [larcv3](https://github.com/DeepLearnPhysics/larcv3)
 [Argonne / DeepLearnPhysics · Lead developer]{.venue}
 
@@ -69,7 +75,7 @@ C/C++ data serialization for sparse and irregular data, built on HDF5 with a
 Python interface. Scaled to 20k+ MPI ranks.
 :::
 
-::: {.entry}
+::: {.entry .g-col-12 .g-col-md-6}
 ### [SparseEventID](https://github.com/coreyjadams/NEXT_SparseEventID)
 [Argonne · Lead developer]{.venue}
 
@@ -78,7 +84,7 @@ object detection, and SimCLR self-supervised representation learning.
 PyTorch.
 :::
 
-::: {.entry}
+::: {.entry .g-col-12 .g-col-md-6}
 ### Event displays for neutrino experiments
 [Yale / Harvard · Author]{.venue}
 
@@ -88,3 +94,5 @@ data, used across several neutrino experiments and the DeepLearnPhysics group.
 [larcv-viewer](https://github.com/DeepLearnPhysics/larcv-viewer){.btn .btn-sm .btn-outline-primary}
 [gallery-framework](https://github.com/TITUS-EVD/gallery-framework){.btn .btn-sm .btn-outline-primary}
 :::
+
+::::
