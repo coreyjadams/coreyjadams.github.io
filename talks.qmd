@@ -2,6 +2,10 @@
 title: "Talks"
 ---
 
-- **ShardTensor: Domain parallelism for high-resolution science** --
-  AI4S Workshop @ SC26, Chicago.
-  [Slides](talks/sc26-shardtensor/index.html)
+::: {.talk}
+### ShardTensor: Domain parallelism for high-resolution science
+
+[AI4S Workshop @ SC26, Chicago]{.venue}
+
+[Slides](talks/sc26-shardtensor/index.html){.btn .btn-sm .btn-primary}
+:::

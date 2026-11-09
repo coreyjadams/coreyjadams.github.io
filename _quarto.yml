@@ -8,11 +8,15 @@ project:
 website:
   title: "Corey Adams"
   site-url: https://coreyadams.net
+  search: false
+  page-footer:
+    center: "© Corey Adams"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - cv.qmd
+      - href: cv.qmd
+        text: CV
       - talks.qmd
     right:
       - icon: github
@@ -22,5 +26,5 @@ website:
 
 format:
   html:
-    theme: litera
-    css: styles.css
+    theme: [cosmo, theme.scss]
+    toc-title: "Contents"

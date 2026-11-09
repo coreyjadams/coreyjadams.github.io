@@ -6,12 +6,19 @@ format:
     toc: true
   typst:
     output-file: cv.pdf
+    include-before-body: cv.typ.header
     papersize: us-letter
     margin:
       x: 0.8in
       y: 0.8in
-format-links: [typst]
+format-links: false
+filters:
+  - cvdate.lua
 ---
+
+::: {.content-visible when-format="html"}
+[<i class="bi bi-file-earmark-pdf"></i> Download PDF](cv.pdf){.btn .btn-sm .btn-outline-primary}
+:::
 
 [LinkedIn](https://www.linkedin.com/in/corey-adams-6b28aa152/) • [GitHub](https://github.com/coreyjadams) • [Google Scholar](https://scholar.google.com/citations?user=tQ0EzpUAAAAJ&hl=en)
 
