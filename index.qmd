@@ -8,8 +8,10 @@ pagetitle: "Corey Adams"
 [Physicist and computational scientist working on AI for science and
 high-performance computing. Senior Software Engineer on PhysicsNeMo at NVIDIA.]{.tagline}
 
-[CV](cv.qmd){.btn .btn-primary}
+[About](about.qmd){.btn .btn-primary}
+[CV](cv.qmd){.btn .btn-outline-primary}
 [PDF](cv.pdf){.btn .btn-outline-primary}
+[Projects](projects.qmd){.btn .btn-outline-primary}
 [Talks](talks.qmd){.btn .btn-outline-primary}
 [<i class="bi bi-github"></i> GitHub](https://github.com/coreyjadams){.btn .btn-outline-secondary}
 [<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/corey-adams-6b28aa152/){.btn .btn-outline-secondary}

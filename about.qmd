@@ -1,0 +1,40 @@
+---
+title: "About"
+---
+
+I'm a physicist turned computational scientist. I build software that lets
+scientific AI run at the scale of the science: very large inputs, many GPUs,
+and models that respect physics.
+
+## Now
+
+I'm a Senior Software Engineer on [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo)
+at NVIDIA, the open-source framework for AI in physics and engineering. I
+invented and architected [ShardTensor](https://docs.nvidia.com/physicsnemo/latest/user-guide/domain_parallelism_entry_point.html),
+PhysicsNeMo's domain-parallelism framework, which scales high-resolution
+scientific data past the memory of a single GPU. I've also led performance
+work on the library, co-authored the GeoTransolver surrogate model for CFD and
+CAE, and led the engineering team through the PhysicsNeMo v2.0 refactor.
+
+## Before
+
+- **AMD (2024):** led AI on the ROCm stack for Instinct GPUs in Technical
+  Marketing Engineering, building demos and teaching material for MI300X.
+- **Argonne National Laboratory (2018–2024):** computational scientist and
+  physicist, jointly in the Leadership Computing Facility and the Physics
+  Division. I was lead of AI software on the Aurora supercomputer, and built
+  neural-network methods for science: wave functions for nuclear
+  many-body physics, differentiable detector simulation in JAX, and deep
+  learning for neutrino and neutrinoless double-beta-decay experiments. I
+  received a DOE Early Career Award in 2021.
+- **Harvard University (2017–2018):** postdoc on the MicroBooNE, SBND and
+  NEXT neutrino experiments, and an early lead in applying deep learning to
+  neutrino physics through the DeepLearnPhysics group.
+- **Yale University (Ph.D. 2017):** dissertation on the first detection of
+  low-energy electron neutrinos in liquid argon time projection chambers.
+
+## Contact
+
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/corey-adams-6b28aa152/).
+My code is on [GitHub](https://github.com/coreyjadams) and my papers are on
+[Google Scholar](https://scholar.google.com/citations?user=tQ0EzpUAAAAJ&hl=en).

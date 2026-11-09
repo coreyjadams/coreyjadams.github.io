@@ -46,13 +46,16 @@ h2 {
 .hero .tagline { font-size: 1.2rem; color: #555; margin-bottom: 1.5rem; }
 .hero .btn { margin: 0 0.4rem 0.5rem 0; }
 
-// Talks list
-.talk {
+// Cards on Talks and Projects pages
+.entry {
   border: 1px solid #e5e5e5;
   border-left: 4px solid $primary;
   border-radius: 4px;
   padding: 1rem 1.25rem;
   margin-bottom: 1rem;
 }
-.talk h3 { font-size: 1.1rem; margin: 0 0 0.25rem; }
-.talk .venue { color: #666; margin-bottom: 0.5rem; }
+.entry h3 { font-size: 1.1rem; margin: 0 0 0.25rem; }
+.entry .venue { display: block;  color: #666; margin-bottom: 0.5rem; }
+.entry h3, .entry h3 a { color: inherit; font-weight: 600; }
+.entry p:last-child { margin-bottom: 0; }
+.entry .btn { margin: 0.25rem 0.3rem 0 0; }
