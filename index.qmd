@@ -26,29 +26,15 @@ high-performance computing. Senior Software Engineer on PhysicsNeMo at NVIDIA.]{
 
 :::: {.grid}
 
-::: {.entry .g-col-12 .g-col-md-4}
+::: {.entry .g-col-12 .g-col-md-6}
 ### [About](about.qmd)
 What I work on now, and the path from neutrino physics to AI for science.
 :::
 
-::: {.entry .g-col-12 .g-col-md-4}
+::: {.entry .g-col-12 .g-col-md-6}
 ### [Projects](projects.qmd)
 PhysicsNeMo, ShardTensor, GeoTransolver, and earlier work at Argonne and in neutrino physics.
 :::
 
-::: {.entry .g-col-12 .g-col-md-4}
-### [Talks](talks.qmd)
-Slides from selected conference talks.
-:::
-
 ::::
-
-## Latest talk
-
-::: {.entry}
-### ShardTensor: Domain parallelism for high-resolution science
-[AI4S Workshop @ SC26, Chicago]{.venue}
-
-[Slides](talks/sc26-shardtensor/index.html){.btn .btn-sm .btn-primary}
-:::
 :::

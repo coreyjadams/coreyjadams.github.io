@@ -27,7 +27,6 @@ beyond one GPU's memory.
 [Docs](https://docs.nvidia.com/physicsnemo/latest/user-guide/domain_parallelism_entry_point.html){.btn .btn-sm .btn-outline-primary}
 [Examples](https://github.com/NVIDIA/physicsnemo/tree/main/examples/minimal/ShardTensorExamples){.btn .btn-sm .btn-outline-primary}
 [Paper](https://arxiv.org/abs/2605.11111){.btn .btn-sm .btn-outline-primary}
-[Talk](talks/sc26-shardtensor/index.html){.btn .btn-sm .btn-outline-primary}
 :::
 
 ::: {.entry .g-col-12 .g-col-md-6}
