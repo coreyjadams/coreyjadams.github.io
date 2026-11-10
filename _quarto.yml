@@ -19,6 +19,7 @@ website:
       - href: cv.qmd
         text: CV
       - projects.qmd
+      - talks.qmd
     right:
       - icon: github
         href: https://github.com/coreyjadams
