@@ -130,3 +130,15 @@ h2 {
 .entry p:last-child { margin-bottom: 0; }
 .entry .btn { margin: 0.3rem 0.35rem 0 0; font-weight: 500; }
 .grid { margin-bottom: 1rem; }
+
+// A bullet list shown as separate cards (About: past projects)
+.cardlist ul { list-style: none; padding-left: 0; }
+.cardlist li {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid $primary;
+  border-radius: 0.6rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.9rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}

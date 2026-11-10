@@ -85,7 +85,7 @@ Postdoctoral Research Associate
 - **[CosmicTagger](https://github.com/coreyjadams/CosmicTagger)** — Deep-learning image segmentation (UResNet) for fundamental physics detectors. Beats state-of-the-art by 5x accuracy; deployed as a comparative benchmark and acceptance test on multiple supercomputers. PyTorch, JAX, and TF implementations. Scaled to thousands of ranks on multiple HPC systems. (Lead Developer, Inactive)
 - **[Larcv3](https://github.com/DeepLearnPhysics/larcv3)** — C/C++ data serialization package for sparse and irregular data, built on HDF5 with a Python interface. Scaled to 20k+ ranks with MPI. (Lead Developer, Inactive)
 - **[SparseEventID](https://github.com/coreyjadams/NEXT_SparseEventID)** — Sparse, 3D computer vision models for fundamental physics detectors. Classification as well as object detection and SimCLR unsupervised representation learning. PyTorch. (Lead Developer, Inactive)
-- **[QMC](https://github.com/Nuclear-Physics-with-Machine-Learning/JAX_QMC_2)** — Differentiable solver of the multibody Schrödinger equation (quantum mechanics) in JAX. Scales with mpi4jax to thousands of ranks. (Lead Developer, Inactive) (Private code, available on request)
+- **[QMC](https://github.com/Nuclear-Physics-with-Machine-Learning/JAX_QMC_Public)** — Differentiable solver of the multibody Schrödinger equation (quantum mechanics) in JAX. Scales with mpi4jax to thousands of ranks. (Lead Developer, Inactive)
 
 ## Awards
 

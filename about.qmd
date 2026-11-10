@@ -2,36 +2,49 @@
 title: "About"
 ---
 
-I'm a physicist turned computational scientist. I build software that lets
-scientific AI run at the scale of the science: very large inputs, many GPUs,
+I'm a physicist, computational scientist, and now software engineer. I build software that lets
+scientific AI run at the native scale of science: very large inputs, many GPUs,
 and models that respect physics.
 
-## Now
+## Currently
 
-I'm a Senior Software Engineer on [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo)
-at NVIDIA, the open-source framework for AI in physics and engineering. I
-invented and architected [ShardTensor](https://docs.nvidia.com/physicsnemo/latest/user-guide/domain_parallelism_entry_point.html),
-PhysicsNeMo's domain-parallelism framework, which scales high-resolution
-scientific data past the memory of a single GPU. I've also led performance
-work on the library, co-authored the GeoTransolver surrogate model for CFD and
-CAE, and led the engineering team through the PhysicsNeMo v2.0 refactor.
+Today, I'm a Senior Software Engineer for AI for Science at NVIDIA.  Primarily,
+I work on [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) and related projects.
+PhysicsNeMo is the open-source framework for AI in physics and engineering.
 
-## Before
+Within PhysicsNeMo, I invented and architected [ShardTensor](https://arxiv.org/abs/2605.11111),
+PhysicsNeMo's [domain-parallelism framework](https://docs.nvidia.com/physicsnemo/latest/user-guide/domain_parallelism_entry_point.html), which scales high-resolution
+scientific data past the memory limitations of a single GPU.  I also designed and built
+our generic high-resolution datapipes, led performance
+work on the library, and co-authored the GeoTransolver surrogate model for CFD and
+CAE. Currently, I am the software architect of PhysicsNeMo.
 
-- **AMD (2024):** led AI on the ROCm stack for Instinct GPUs in Technical
-  Marketing Engineering, building demos and teaching material for MI300X.
-- **Argonne National Laboratory (2018–2024):** computational scientist and
-  physicist, jointly in the Leadership Computing Facility and the Physics
-  Division. I was lead of AI software on the Aurora supercomputer, and built
-  neural-network methods for science: wave functions for nuclear
-  many-body physics, differentiable detector simulation in JAX, and deep
-  learning for neutrino and neutrinoless double-beta-decay experiments. I
-  received a DOE Early Career Award in 2021.
-- **Harvard University (2017–2018):** postdoc on the MicroBooNE, SBND and
-  NEXT neutrino experiments, and an early lead in applying deep learning to
-  neutrino physics through the DeepLearnPhysics group.
-- **Yale University (Ph.D. 2017):** dissertation on the first detection of
-  low-energy electron neutrinos in liquid argon time projection chambers.
+## Past Projects
+
+I have worked on some fascinating projects in my past.  Here's a curated selection:
+
+::: {.cardlist}
+- At Argonne National Laboratory, I was a Computational Scientist and physicist
+  from 2018 to 2024.  I was the lead of AI software for the Aurora Supercomputer,
+  which [debuted at #2 on the TOP500](https://top500.org/lists/top500/2023/11/).
+  As part of that work, I developed and led multiple deep learning performance
+  benchmarks both on single GPUs and at scale, up to thousands of GPUs, focusing
+  on scientific applications that real Argonne users might encounter.
+- While at Argonne, I also pursued fundamental research of neutrinoless double
+  beta decay with the NEXT Collaboration, based in Spain.  I developed novel
+  techniques for sparse neural networks to detect signals of interest, and built
+  prototype detectors for the next generations of searches.  In 2021 I was awarded
+  a Department of Energy Early Career Award for this research.
+- In collaboration with A. Lovato at Argonne, we combined theoretical nuclear physics
+  with machine learning techniques to publish some of the [first solutions of nuclear
+  many body problems with neural networks](https://arxiv.org/abs/2007.14282).
+- Prior to my work at Argonne, I was a postdoc at Harvard University, working
+  with Professor Roxanne Guenette (now at University of Manchester) on the MicroBooNE
+  and NEXT experiments.
+- My PhD research was at Yale University, with Professors Bonnie Fleming (now at University of Chicago)
+  and Ornella Palamara (now at Fermilab) on [MicroBooNE](https://microboone.fnal.gov/) and [ArgoNeuT](https://news.fnal.gov/2020/07/argoneut-sheds-light-on-electron-neutrino-interactions/).  My dissertation research
+  was the [First Observation of Low Energy Electron Neutrinos in a Liquid Argon Time Projection Chamber](https://arxiv.org/abs/1610.04102).
+:::
 
 ## Contact
 

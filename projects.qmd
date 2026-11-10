@@ -59,12 +59,12 @@ versions, scaled to thousands of ranks.
 :::
 
 ::: {.entry .g-col-12 .g-col-md-6}
-### [QMC](https://github.com/Nuclear-Physics-with-Machine-Learning/JAX_QMC_2)
+### [QMC](https://github.com/Nuclear-Physics-with-Machine-Learning/JAX_QMC_Public)
 [Argonne · Lead developer]{.venue}
 
 Differentiable solver for the many-body Schrödinger equation in JAX, using
 neural-network wave functions for light nuclei. Scales with mpi4jax to
-thousands of ranks. (Private code, available on request.)
+thousands of ranks.
 :::
 
 ::: {.entry .g-col-12 .g-col-md-6}
