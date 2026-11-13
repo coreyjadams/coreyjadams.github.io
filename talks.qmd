@@ -9,7 +9,7 @@ title: "Talks"
 
 [AI4S Workshop @ SC26, Chicago]{.venue}
 
-[Slides](talks/sc26-shardtensor/index.html){.btn .btn-sm .btn-primary}
+[Slides](talks/sc26-shardtensor/index.html){.btn .btn-sm .btn-primary} [PDF](talks/sc26-shardtensor/slides.pdf){.btn .btn-sm .btn-outline-secondary}
 :::
 
 ::::
