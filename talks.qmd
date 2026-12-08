@@ -5,6 +5,14 @@ title: "Talks"
 :::: {.grid}
 
 ::: {.entry .g-col-12 .g-col-md-6}
+### GeoTransolver: Multi-scale, geometry-aware physics attention for engineering simulation
+
+[NeurIPS 2026]{.venue}
+
+[Slides](talks/neurips26-geotransolver/index.html){.btn .btn-sm .btn-primary} [PDF](talks/neurips26-geotransolver/slides.pdf){.btn .btn-sm .btn-outline-secondary}
+:::
+
+::: {.entry .g-col-12 .g-col-md-6}
 ### ShardTensor: Domain parallelism for high-resolution science
 
 [AI4S Workshop @ SC26, Chicago]{.venue}
